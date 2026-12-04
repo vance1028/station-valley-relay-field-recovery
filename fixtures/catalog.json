@@ -1,0 +1,74 @@
+{
+  "nodes": {
+    "WIND-A": {
+      "role": "station",
+      "switch": "break"
+    },
+    "WIND-B": {
+      "role": "station",
+      "switch": "trial"
+    },
+    "GAP": {
+      "role": "relay"
+    },
+    "ROCK": {
+      "role": "relay"
+    },
+    "HUB": {
+      "role": "center"
+    }
+  },
+  "links": [
+    {
+      "a": "WIND-A",
+      "b": "GAP",
+      "roundBytes": 4600
+    },
+    {
+      "a": "WIND-A",
+      "b": "ROCK",
+      "roundBytes": 3800
+    },
+    {
+      "a": "WIND-B",
+      "b": "GAP",
+      "roundBytes": 4000
+    },
+    {
+      "a": "WIND-B",
+      "b": "ROCK",
+      "roundBytes": 3400
+    },
+    {
+      "a": "GAP",
+      "b": "HUB",
+      "roundBytes": 7400
+    },
+    {
+      "a": "ROCK",
+      "b": "HUB",
+      "roundBytes": 4600
+    },
+    {
+      "a": "HUB",
+      "b": "ROCK",
+      "roundBytes": 1200
+    },
+    {
+      "a": "HUB",
+      "b": "GAP",
+      "roundBytes": 1000
+    }
+  ],
+  "traffic": {
+    "warning": {
+      "bytes": 430,
+      "maxRounds": 2
+    },
+    "regular": {
+      "bytes": 780,
+      "maxRounds": 10
+    }
+  },
+  "roundMs": 1000
+}

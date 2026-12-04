@@ -1,0 +1,14 @@
+{"id": "cap-01", "kind": "path", "source": "WIND-A", "at": 100, "data": {"generation": "a1", "hops": ["WIND-A", "GAP", "HUB"], "actual": true}}
+{"id": "cap-02", "kind": "path", "source": "WIND-B", "at": 105, "data": {"generation": "b1", "hops": ["WIND-B", "GAP", "HUB"], "actual": true}}
+{"id": "cap-03", "kind": "counter", "source": "GAP", "at": 800, "data": {"boot": 3, "peer": "HUB", "tx": 82, "rx": 0}}
+{"id": "cap-04", "kind": "counter", "source": "HUB", "at": 900, "data": {"boot": 21, "peer": "GAP", "tx": 93, "rx": 5}}
+{"id": "cap-05", "kind": "buffer", "source": "WIND-A", "at": 1003, "data": {"boot": "v9", "from": 815, "through": 829, "warningSeq": [819, 826]}}
+{"id": "cap-06", "kind": "probe", "source": "ROCK", "at": 1110, "data": {"probe": "P-9", "from": "WIND-A", "to": "ROCK", "nonce": "f33", "received": true}}
+{"id": "cap-07", "kind": "probe", "source": "HUB", "at": 1140, "data": {"probe": "P-10", "from": "ROCK", "to": "HUB", "nonce": "g33", "received": true}}
+{"id": "cap-08", "kind": "switch", "source": "DESK", "at": 1310, "data": {"work": "SW-A", "node": "WIND-A", "via": ["ROCK"], "bytesPerRound": 2800}}
+{"id": "cap-09", "kind": "switch", "source": "DESK", "at": 1330, "data": {"work": "SW-B", "node": "WIND-B", "via": ["ROCK"], "bytesPerRound": 2400}}
+{"id": "cap-10", "kind": "reboot", "source": "ROCK", "at": 1600, "data": {"boot": 4}}
+{"id": "cap-11", "kind": "path", "source": "WIND-A", "at": 1703, "data": {"generation": "a2", "hops": ["WIND-A", "ROCK", "HUB"], "actual": true}}
+{"id": "cap-12", "kind": "measurement", "source": "WIND-A", "at": 1800, "data": {"boot": "v9", "sequence": 829, "class": "warning", "gustMps": 25, "path": ["WIND-A", "ROCK", "HUB"]}}
+{"id": "cap-13", "kind": "field", "source": "CREW", "at": 3010, "data": {"work": "SW-A", "device": "GAP", "action": "connector-replaced", "siteRound": 3}}
+{"id": "cap-14", "kind": "measurement", "source": "WIND-A", "at": 3210, "data": {"boot": "v9", "sequence": 829, "class": "warning", "gustMps": 25, "path": ["WIND-A", "GAP", "HUB"]}}
